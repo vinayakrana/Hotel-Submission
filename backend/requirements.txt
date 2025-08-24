@@ -1,0 +1,39 @@
+# FastAPI and Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database and ORM
+sqlmodel==0.0.14
+
+# AI and ML
+openai==1.40.0
+google-generativeai==0.7.2
+groq==0.9.0
+mistralai==1.0.0
+sentence-transformers==2.2.2
+chromadb==0.4.22
+huggingface_hub==0.20.3
+
+# LangChain Framework (0.2.x compatible versions)
+langchain==0.2.17
+langchain-community==0.2.17
+langchain-openai==0.1.25
+langchain-google-genai==1.0.10
+langchain-groq==0.1.9
+langchain-mistralai==0.1.12
+
+# Utilities
+pydantic==2.8.2
+pydantic-settings==2.4.0
+python-dotenv==1.0.0
+
+# Database - Supabase
+supabase==2.9.1
+
+# Authentication
+pyjwt==2.8.0
+
+# QR Code Generation
+qrcode==7.4.2
+pillow==10.2.0
